@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container{
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            background-color:green;
+            height:100vh;
+        }
+        button{
+            margin:10px;
+            border-radius:10px;
+            width:100px;
+            height:50px;
+            background-color:tomato;
+        }
+        img{
+            width:200px;
+            height:200px;
+            border-radius:50%
+        }
+
+    </style>
+</head>
+<body>
+    <div id="container">
+    <div>
+    <img id="cartoon" src="https://c.tenor.com/-p7GEEg6cTkAAAAC/tenor.gif"/>
+    </div>
+    <div>
+
+    <button id="is_singing" onclick="is_singing()">singing</button>
+    <button id="is_dancing" onclick="is_dancing()">dancing</button>
+    <button id="is_cooking" onclick="is_cooking()">cooking</button>
+    </div>
+    </div>
+    <script>
+        function is_singing(){
+           let a = document.getElementById("cartoon")
+            a.src="https://c.tenor.com/58kT_Qi2sGAAAAAC/tenor.gif"
+            console.log("singing")
+        }
+        function is_dancing(){
+           let a = document.getElementById("cartoon")
+            a.src="https://media.tenor.com/j-nvjwHJBXMAAAAi/pengu-pudgy.gif"
+            console.log("dancing")
+        }
+         function is_cooking(){
+           let a = document.getElementById("cartoon")
+            a.src="https://media.tenor.com/7qFULBHgzlYAAAAi/bubu-cooking-dudu-bubu.gif"
+            console.log("cooking")
+        }
+    </script>
+</body>
+</html>
